@@ -1,0 +1,11 @@
+﻿{
+  "version": 2,
+  "builds": [
+    {
+      "src": "internarea/next.config.js",
+      "use": "@vercel/next"
+    }
+  ],
+  "framework": "nextjs",
+  "rootDirectory": "internarea"
+}
