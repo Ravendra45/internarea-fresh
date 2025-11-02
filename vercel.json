@@ -1,11 +1,5 @@
 ﻿{
-  "version": 2,
-  "builds": [
-    {
-      "src": "internarea/next.config.js",
-      "use": "@vercel/next"
-    }
-  ],
-  "framework": "nextjs",
-  "rootDirectory": "internarea"
+  "installCommand": "npm ci --prefix internarea",
+  "buildCommand": "npm run build --prefix internarea",
+  "framework": "nextjs"
 }
