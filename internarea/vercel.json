@@ -1,5 +1,0 @@
-﻿{
-  "installCommand": "npm ci --prefix internarea",
-  "buildCommand": "npm run build --prefix internarea",
-  "framework": "create-react-app"
-}
